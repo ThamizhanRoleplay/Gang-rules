@@ -11,7 +11,7 @@
         body {
             background-color: #080b13;
             background-image: 
-                linear-gradient(rgba(8, 11, 19, 0.8), rgba(8, 11, 19, 0.85)),
+                linear-gradient(rgba(8, 11, 19, 0.75), rgba(8, 11, 19, 0.82)),
                 url('https://media.discordapp.net/attachments/1529106101512179893/1538411912008572948/content.png?ex=6a82953e&is=6a8143be&hm=454b0f761405b81915387badb8dc404b5c39e2d5495d12a7864bcfa7e0cad0db&=&format=webp&quality=lossless&width=1024&height=546');
             background-size: cover;
             background-position: center;
@@ -21,21 +21,25 @@
         }
         /* Main Container Styling */
         .glass-card {
-            background: rgba(11, 15, 25, 0.75);
+            background: rgba(11, 15, 25, 0.65);
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
             border: 1px solid rgba(255, 255, 255, 0.08);
         }
-        /* Inner Rule Boxes (matching screenshot style) */
+        /* Transparent Inner Rule Boxes */
         .rule-box {
-            background: rgba(13, 18, 30, 0.9);
-            border: 1px solid rgba(139, 92, 246, 0.2);
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+            background: rgba(13, 18, 30, 0.35);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border: 1px solid rgba(139, 92, 246, 0.25);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
         }
-        /* Nested Sub-boxes */
+        /* Transparent Nested Sub-boxes */
         .sub-box {
-            background: rgba(8, 12, 20, 0.75);
-            border: 1px solid rgba(255, 255, 255, 0.05);
+            background: rgba(8, 12, 20, 0.3);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+            border: 1px solid rgba(255, 255, 255, 0.06);
         }
         /* Custom Scrollbar */
         ::-webkit-scrollbar {
@@ -68,7 +72,7 @@
 
             <!-- Back to Main / Discord Button -->
             <div class="flex items-center space-x-3">
-                <a href="https://thamizhanroleplay.github.io/main/" class="px-4 py-2 rounded-xl bg-gray-800 hover:bg-gray-700 text-gray-200 font-semibold text-sm transition-all border border-gray-700">
+                <a href="https://thamizhanroleplay.github.io/main/" class="px-4 py-2 rounded-xl bg-gray-800/80 hover:bg-gray-700 text-gray-200 font-semibold text-sm transition-all border border-gray-700">
                     &larr; Home
                 </a>
                 <a href="https://discord.gg/ag6SbcdHAr" target="_blank" class="px-5 py-2 rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-sm shadow-lg shadow-red-600/30 transition-all">
@@ -83,7 +87,7 @@
         <div class="glass-card rounded-2xl p-6 sm:p-12 shadow-2xl relative overflow-hidden space-y-8">
             
             <!-- Title Header -->
-            <div class="border-b border-gray-800 pb-6 text-center sm:text-left">
+            <div class="border-b border-gray-800/60 pb-6 text-center sm:text-left">
                 <h2 class="text-3xl sm:text-4xl font-extrabold text-white flex items-center justify-center sm:justify-start space-x-3">
                     <span>🇮🇳</span>
                     <span class="bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">THAMIZHAN ROLEPLAY</span>
@@ -92,7 +96,7 @@
             </div>
 
             <!-- Warning Banner -->
-            <div class="sub-box border-l-4 border-red-600 p-4 rounded-r-xl text-red-200 text-sm leading-relaxed">
+            <div class="sub-box border-l-4 border-red-500 p-4 rounded-r-xl text-red-200 text-sm leading-relaxed">
                 ⚠️ <strong>All gang members are required to follow these rules.</strong> Breaking the rules may result in warnings, strikes, suspension, or gang removal.
             </div>
 
@@ -206,14 +210,14 @@
             </div>
 
             <!-- GANG STRIKE SYSTEM -->
-            <div class="border-t border-gray-800 pt-8 space-y-6">
+            <div class="border-t border-gray-800/60 pt-8 space-y-6">
                 <h3 class="text-2xl font-black text-white flex items-center space-x-2">
                     <span>⚔️</span>
                     <span class="bg-gradient-to-r from-yellow-400 to-red-500 bg-clip-text text-transparent">GANG STRIKE SYSTEM</span>
                 </h3>
 
                 <!-- First Strike -->
-                <div class="rule-box p-5 sm:p-6 rounded-xl border-yellow-900/40">
+                <div class="rule-box p-5 sm:p-6 rounded-xl border-yellow-500/30">
                     <h4 class="text-lg font-bold text-yellow-400 mb-2">🟡 FIRST STRIKE</h4>
                     <p class="text-gray-300 text-sm mb-2">A formal warning will be issued explaining:</p>
                     <ul class="list-disc list-inside text-sm text-gray-300 space-y-1 mb-3">
@@ -227,7 +231,7 @@
                 </div>
 
                 <!-- Second Strike -->
-                <div class="rule-box p-5 sm:p-6 rounded-xl border-orange-900/40">
+                <div class="rule-box p-5 sm:p-6 rounded-xl border-orange-500/30">
                     <h4 class="text-lg font-bold text-orange-400 mb-2">🟠 SECOND STRIKE</h4>
                     <p class="text-gray-300 text-sm mb-2">A second violation will result in further disciplinary action against the members involved.</p>
                     <p class="text-sm font-semibold text-orange-300 mb-1">Punishment:</p>
@@ -238,7 +242,7 @@
                 </div>
 
                 <!-- Third Strike -->
-                <div class="rule-box p-5 sm:p-6 rounded-xl border-red-900/50">
+                <div class="rule-box p-5 sm:p-6 rounded-xl border-red-500/30">
                     <h4 class="text-lg font-bold text-red-400 mb-2">🔴 THIRD STRIKE</h4>
                     <p class="text-gray-300 text-sm mb-2">A third strike is considered a serious violation.</p>
                     <p class="text-sm font-semibold text-red-300 mb-1">Punishment:</p>
@@ -250,7 +254,7 @@
             </div>
 
             <!-- SPECIAL CONSIDERATIONS -->
-            <div class="border-t border-gray-800 pt-8 space-y-6">
+            <div class="border-t border-gray-800/60 pt-8 space-y-6">
                 <h3 class="text-2xl font-black text-white flex items-center space-x-2">
                     <span>🎯</span>
                     <span class="bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">SPECIAL CONSIDERATIONS</span>
@@ -289,8 +293,8 @@
             </div>
 
             <!-- ROLEPLAY FIRST -->
-            <div class="border-t border-gray-800 pt-8 space-y-4">
-                <div class="rule-box p-6 rounded-xl text-center space-y-3 border-purple-900/40">
+            <div class="border-t border-gray-800/60 pt-8 space-y-4">
+                <div class="rule-box p-6 rounded-xl text-center space-y-3 border-purple-500/30">
                     <h3 class="text-xl font-black text-purple-300">🎭 ROLEPLAY FIRST</h3>
                     <p class="text-xs font-bold tracking-wider text-red-400 uppercase">❤️ THAMIZHAN ROLEPLAY IS A ROLEPLAY SERVER — NOT A PERSONAL GANG SERVER, DEATHMATCH SERVER, OR FREE-ROAM SERVER.</p>
                     <p class="text-sm text-gray-300">Every action must have a proper RP reason.</p>
@@ -305,7 +309,7 @@
             </div>
 
             <!-- HOSTAGE RULES -->
-            <div class="border-t border-gray-800 pt-8 space-y-6">
+            <div class="border-t border-gray-800/60 pt-8 space-y-6">
                 <h3 class="text-2xl font-black text-white flex items-center space-x-2">
                     <span>🚨</span>
                     <span class="bg-gradient-to-r from-red-400 to-purple-400 bg-clip-text text-transparent">HOSTAGE RULES</span>
@@ -345,7 +349,7 @@
             </div>
 
             <!-- REPEAT TARGETING RULE -->
-            <div class="border-t border-gray-800 pt-8 space-y-4">
+            <div class="border-t border-gray-800/60 pt-8 space-y-4">
                 <div class="rule-box p-5 sm:p-6 rounded-xl">
                     <h3 class="text-lg font-bold text-white mb-2">🎯 REPEAT TARGETING RULE</h3>
                     <p class="text-gray-300 text-sm leading-relaxed mb-2">Continuously targeting the same player is strictly prohibited.</p>
@@ -355,7 +359,7 @@
             </div>
 
             <!-- Footer Motto Box -->
-            <div class="border-t border-gray-800 pt-6 text-center space-y-2">
+            <div class="border-t border-gray-800/60 pt-6 text-center space-y-2">
                 <h4 class="text-lg font-black bg-gradient-to-r from-blue-400 via-purple-400 to-red-400 bg-clip-text text-transparent">🏆 THAMIZHAN ROLEPLAY</h4>
                 <div class="flex flex-wrap justify-center gap-4 text-xs text-gray-300">
                     <span>🎭 Create stories, not random fights.</span>
